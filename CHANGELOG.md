@@ -16,6 +16,7 @@ exactly that versioned section and publishes it as the GitHub Release body.
 ### Added
 
 - Advisory factory design review after CI for eligible pull requests. It does not gate merges.
+- Run factory design review directly on eligible pull requests so its result appears in PR checks.
 
 - A read-only scheduled dry run that reports stale pull request candidates without changing NetworkManager or Cloudflare DNS configuration.
 
